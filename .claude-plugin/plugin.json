@@ -1,0 +1,21 @@
+{
+  "name": "session-orchestrator",
+  "displayName": "Session Orchestrator",
+  "version": "1.0.0",
+  "description": "Designate one Claude Code session as the orchestrator (parent) of a project, so the project's other sessions resolve it by name, report verified results back to it, and route their questions through it instead of asking the user several times.",
+  "author": {
+    "name": "Mario Campbell",
+    "url": "https://github.com/mcampbellr"
+  },
+  "homepage": "https://github.com/mcampbellr/claude-orchestrator",
+  "repository": "https://github.com/mcampbellr/claude-orchestrator",
+  "license": "MIT",
+  "keywords": [
+    "orchestration",
+    "multi-session",
+    "sessions",
+    "delegation",
+    "workflow",
+    "tmux"
+  ]
+}

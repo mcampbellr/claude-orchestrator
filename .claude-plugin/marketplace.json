@@ -1,0 +1,27 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "session-orchestrator",
+  "description": "A parent/child coordination layer for multiple Claude Code sessions working on the same project.",
+  "owner": {
+    "name": "Mario Campbell",
+    "url": "https://github.com/mcampbellr"
+  },
+  "plugins": [
+    {
+      "name": "session-orchestrator",
+      "source": "./",
+      "description": "Designate one Claude Code session as the orchestrator (parent) of a project: a name convention, a filesystem registry, and the protocol the project's other sessions follow to report back and route their questions.",
+      "author": {
+        "name": "Mario Campbell"
+      },
+      "license": "MIT",
+      "category": "workflow",
+      "keywords": [
+        "orchestration",
+        "multi-session",
+        "delegation",
+        "workflow"
+      ]
+    }
+  ]
+}
