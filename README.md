@@ -30,6 +30,7 @@ protocol written as skills and a rule.
 |---|---|
 | `skills/orchestrator` | Turns the current session into the orchestrator: identity, conflict check, rename, registration, and the role to hold for the rest of the session. |
 | `skills/orchestrator/scripts/orq.py` | The helper: `whoami`, `slug`, `register`, `resolve`. JSON output, exit 2 when no orchestrator is live. |
+| `skills/spawn-tmux-agent` | Starts worker agents: one new tmux window per agent in the current tmux session, each running `claude` with its prompt from a file. |
 | `skills/orq-status` | A plain-language table of what every session of the project is doing and how it is going, for when the human asks "how is everything going". |
 | `rules/orchestrator-worker.md` | The worker-side half: how the other sessions resolve the orchestrator, report back, and route their questions through it. |
 
@@ -55,8 +56,8 @@ and add this line to `~/.claude/CLAUDE.md`:
 @rules/orchestrator-worker.md
 ```
 
-As plain user-level skills instead of a plugin, copy `skills/orchestrator` and `skills/orq-status`
-into `~/.claude/skills/` and install the rule the same way. Both skills resolve the helper script
+As plain user-level skills instead of a plugin, copy `skills/orchestrator`, `skills/orq-status` and `skills/spawn-tmux-agent`
+into `~/.claude/skills/` and install the rule the same way. The skills resolve their scripts
 in either layout.
 
 ## Usage
