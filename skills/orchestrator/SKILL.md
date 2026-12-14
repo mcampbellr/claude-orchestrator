@@ -65,6 +65,9 @@ session picker (`Ctrl+R`) or the desktop/Remote Control UI can
 - **Delegating to other sessions:** when sending work with `SendMessage`, end the message with
   `When you are done, notify orq-<project> with SendMessage (verified result + blockers).` and pass
   `notify_when_idle: true` so an idle notice arrives even if the worker forgets to report.
+- **Starting new workers:** to launch fresh agent sessions, use the `spawn-tmux-agent` skill from
+  this plugin: one tmux **window** per agent, in this same tmux session, each running `claude` with
+  its prompt. Never use panes, a separate session, or `Agent`-tool subagents for this.
 - **Tracking:** keep a running list of delegated items → session name → status. Update it as
   `<cross-session-message>` reports or idle notices arrive; report verified outcomes to the user,
   never assumed ones (an idle notice means the turn ended, not that the work succeeded).
